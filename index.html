@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d19" />
+  <meta
+    name="description"
+    content="Tiépps é um estúdio independente de aplicativos. Conheça o Mistério Hacks, nosso primeiro app."
+  />
+  <title>Tiépps — Estúdio de Apps</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Tiépps - início">
+        <span class="brand-code">&lt;</span>
+        <span class="brand-name">Tiépps</span>
+        <span class="brand-code">/&gt;</span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+        <a href="#app">Mistério Hacks</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow hero-glow-a"></div>
+      <div class="hero-glow hero-glow-b"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">ESTÚDIO DE APLICATIVOS</div>
+          <h1>
+            Tiépps
+            <span>apps e jogos para celular.</span>
+          </h1>
+          <p class="hero-text">
+            Estúdio independente de aplicativos.
+          </p>
+        </div>
+
+        <div class="hero-visual reveal delay-1" aria-label="Logo Tiépps">
+          <div class="hero-logo-card">
+            <div class="hero-logo-phone">
+              <span class="hero-logo-mark">&lt;Tiépps/&gt;</span>
+            </div>
+            <span class="hero-logo-caption">ESTÚDIO DE APLICATIVOS</span>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="floating-tag tag-code">&lt;/&gt;</span>
+          <span class="floating-tag tag-pin">app</span>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="section app-section" id="app">
+      <div class="container app-grid">
+        <div class="app-art reveal">
+          <div class="app-card-image">
+            <img src="assets/misterio-hacks.png" alt="Capa do Mistério Hacks" />
+          </div>
+        </div>
+
+        <div class="app-copy reveal delay-1">
+          <span class="eyebrow">NOSSO APP</span>
+          <h2>Mistério Hacks</h2>
+          <p class="lead">
+            Um jogo de investigação inspirado nos clássicos de perseguição e localização.
+            O jogador analisa pistas, viaja entre cidades e tenta encontrar o suspeito.
+          </p>
+
+          <ul class="feature-list">
+            <li>
+              <span>✓</span>
+              <div>
+                <strong>Investigue casos</strong>
+                <p>Leia pistas e descubra para onde o suspeito foi.</p>
+              </div>
+            </li>
+            <li>
+              <span>✓</span>
+              <div>
+                <strong>Viaje pelo mapa</strong>
+                <p>Escolha destinos e continue a investigação.</p>
+              </div>
+            </li>
+            <li>
+              <span>✓</span>
+              <div>
+                <strong>Encontre o suspeito</strong>
+                <p>Use as informações coletadas para concluir cada caso.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="release-box">
+            <span class="status-dot"></span>
+            <div>
+              <small>STATUS</small>
+              <strong>Em desenvolvimento</strong>
+            </div>
+          </div>
+
+          <p class="privacy-link-wrap"><a class="text-link" href="privacy.html">Política de privacidade do Mistério Hacks →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container contact-inner reveal">
+        <div>
+          <span class="eyebrow">TIÉPPS</span>
+          <h2>Contato</h2>
+          <p>Para falar sobre o Mistério Hacks ou sobre a Tiépps, <a class="text-link" href="mailto:eduapu@gmail.com"> entre em contato</a>.</p>
+        </div>
+
+        <a class="brand brand-footer" href="#inicio">
+          <span class="brand-code">&lt;</span>
+          <span class="brand-name">Tiépps</span>
+          <span class="brand-code">/&gt;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Tiépps. Todos os direitos reservados.</span>
+      <span><a href="privacy.html">Política de privacidade</a> · Estúdio de aplicativos</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
